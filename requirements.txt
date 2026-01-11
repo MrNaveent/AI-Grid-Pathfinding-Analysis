@@ -1,0 +1,4 @@
+python-sat
+pandas
+matplotlib
+numpy
